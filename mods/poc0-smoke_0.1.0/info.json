@@ -1,0 +1,11 @@
+{
+  "name": "poc0-smoke",
+  "version": "0.1.0",
+  "title": "PoC-0 Interpose smoke (engine + live_pack embed)",
+  "author": "mod-interface-expert-2",
+  "description": "PoC-0: runs engine/ + live_pack.lua in Factorio 2.1.24 and writes solve output for offline byte comparison.",
+  "factorio_version": "2.1",
+  "dependencies": [
+    "base >= 2.1.0"
+  ]
+}

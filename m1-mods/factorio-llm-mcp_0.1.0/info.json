@@ -1,0 +1,11 @@
+{
+  "name": "factorio-llm-mcp",
+  "version": "0.1.0",
+  "title": "Factorio LLM MCP bridge (M1: session_hello + dual-channel blueprint read)",
+  "author": "factorio-llm-mod team",
+  "description": "Exposes a remote interface 'factorio_llm_mcp.dispatch' consumed by the Python RCON bridge. M1 implements session_hello and the dual-channel read_blueprint_library / read_blueprint_item tools (contract mcp-contract.md).",
+  "factorio_version": "2.1",
+  "dependencies": [
+    "base >= 2.1.0"
+  ]
+}

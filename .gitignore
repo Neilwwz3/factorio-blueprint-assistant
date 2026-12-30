@@ -1,0 +1,11 @@
+.env*
+*.pem
+*.key
+*.log
+__pycache__/
+.venv/
+factorio-data/
+config/
+server-settings.json
+player-data.json
+*.zip
